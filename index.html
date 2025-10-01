@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura AI - Web Dev, AI & Digital Marketing Expert</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-sparkles"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Aura AI</h1>
+                        <span>Web Dev, AI & Digital Marketing Expert</span>
+                    </div>
+                </div>
+                <div class="status-indicator">
+                    <div class="status-dot"></div>
+                    <span>Online</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Chat Container -->
+        <main class="chat-main">
+            <div class="chat-container" id="chatContainer">
+                <!-- Welcome message -->
+                <div class="message-bubble bot-message welcome-message">
+                    <div class="message-header">
+                        <div class="avatar">
+                            <i class="fas fa-sparkles"></i>
+                        </div>
+                        <div class="sender-info">
+                            <span class="sender-name">Aura AI</span>
+                            <span class="message-time">Just now</span>
+                        </div>
+                    </div>
+                    <div class="message-content">
+                        <p>Hello! I'm Aura, your expert AI assistant specializing in <span class="topic-badge topic-web-dev">Web Development</span>, <span class="topic-badge topic-ai-tech">AI Technology</span>, and <span class="topic-badge topic-digital-marketing">Digital Marketing</span>.</p>
+                        <p>I can help you with technical questions, strategy planning, and implementation guidance. What would you like to explore today?</p>
+                    </div>
+                    <div class="suggestion-chips">
+                        <div class="chip web-dev" data-msg="Explain modern web development frameworks">
+                            <i class="fas fa-code"></i>
+                            Web Dev Frameworks
+                        </div>
+                        <div class="chip ai-tech" data-msg="Tell me about AI in digital marketing">
+                            <i class="fas fa-robot"></i>
+                            AI in Marketing
+                        </div>
+                        <div class="chip digital-marketing" data-msg="What is SEO and how does it work?">
+                            <i class="fas fa-chart-line"></i>
+                            SEO Basics
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Typing Indicator -->
+            <div class="typing-indicator hidden" id="typingIndicator">
+                <div class="message-bubble bot-message">
+                    <div class="message-header">
+                        <div class="avatar">
+                            <i class="fas fa-sparkles"></i>
+                        </div>
+                        <div class="sender-info">
+                            <span class="sender-name">Aura AI</span>
+                        </div>
+                    </div>
+                    <div class="typing-animation">
+                        <span>Researching</span>
+                        <div class="typing-dots">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <div class="input-actions">
+                        <button class="action-btn" title="Attach file">
+                            <i class="fas fa-paperclip"></i>
+                        </button>
+                        <button class="action-btn" title="Voice input">
+                            <i class="fas fa-microphone"></i>
+                        </button>
+                    </div>
+                    <input type="text" id="userInput" placeholder="Ask about web dev, AI, or digital marketing...">
+                    <div class="input-actions">
+                        <button class="action-btn" title="Emoji">
+                            <i class="fas fa-smile"></i>
+                        </button>
+                        <button class="action-btn" id="sendButton" title="Send message">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="input-footer">
+                    <span>Aura AI specializes in Web Development, AI Technology, and Digital Marketing</span>
+                </div>
+            </div>
+        </main>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <h3>Expertise Areas</h3>
+                <div class="tool-buttons">
+                    <button class="tool-btn" id="webDevBtn">
+                        <i class="fas fa-code"></i>
+                        Web Development
+                    </button>
+                    <button class="tool-btn" id="aiTechBtn">
+                        <i class="fas fa-robot"></i>
+                        AI Technology
+                    </button>
+                    <button class="tool-btn" id="digitalMarketingBtn">
+                        <i class="fas fa-bullhorn"></i>
+                        Digital Marketing
+                    </button>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Quick Topics</h3>
+                <div class="capabilities">
+                    <div class="capability">
+                        <i class="fas fa-paint-brush"></i>
+                        <span>Frontend Development</span>
+                    </div>
+                    <div class="capability">
+                        <i class="fas fa-server"></i>
+                        <span>Backend Systems</span>
+                    </div>
+                    <div class="capability">
+                        <i class="fas fa-brain"></i>
+                        <span>Machine Learning</span>
+                    </div>
+                    <div class="capability">
+                        <i class="fas fa-search"></i>
+                        <span>SEO Strategies</span>
+                    </div>
+                    <div class="capability">
+                        <i class="fas fa-envelope-open-text"></i>
+                        <span>Email Marketing</span>
+                    </div>
+                    <div class="capability">
+                        <i class="fas fa-ad"></i>
+                        <span>PPC Advertising</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Recent Chats</h3>
+                <div class="recent-chats">
+                    <div class="chat-preview">
+                        <div class="chat-title">React vs Vue Comparison</div>
+                        <div class="chat-snippet">Which framework is better for...</div>
+                    </div>
+                    <div class="chat-preview">
+                        <div class="chat-title">AI Content Generation</div>
+                        <div class="chat-snippet">How to use GPT for marketing...</div>
+                    </div>
+                    <div class="chat-preview">
+                        <div class="chat-title">SEO Technical Audit</div>
+                        <div class="chat-snippet">Key factors for website ranking...</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
